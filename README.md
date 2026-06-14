@@ -890,11 +890,3 @@ you may not use this file except in compliance with the License.
 **Learn more:** [Choose a License - Apache 2.0](https://choosealicense.com/licenses/apache-2.0/)
 
 ---
-
-<p align="center">
-  <b>⭐ If you find DataHub useful, please star the repository! ⭐</b>
-</p>
-
-<p align="center">
-  Made with ❤️ by the DataHub community
-</p>
